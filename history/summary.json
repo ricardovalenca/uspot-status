@@ -4,17 +4,17 @@
     "url": "https://api-hml.uspot.com.br/health",
     "icon": "https://icons.duckduckgo.com/ip3/api-hml.uspot.com.br.ico",
     "slug": "api",
-    "status": "down",
+    "status": "up",
     "uptime": "99.91%",
-    "uptimeDay": "99.62%",
-    "uptimeWeek": "99.95%",
-    "uptimeMonth": "99.98%",
+    "uptimeDay": "99.33%",
+    "uptimeWeek": "99.90%",
+    "uptimeMonth": "99.97%",
     "uptimeYear": "99.91%",
-    "time": 1429,
-    "timeDay": 656,
+    "time": 1420,
+    "timeDay": 652,
     "timeWeek": 636,
-    "timeMonth": 722,
-    "timeYear": 1429,
+    "timeMonth": 720,
+    "timeYear": 1420,
     "dailyMinutesDown": {
       "2026-10-29": 2,
       "2026-11-01": 10,
@@ -25,7 +25,7 @@
       "2026-11-15": 5,
       "2026-11-18": 5,
       "2026-11-24": 5,
-      "2026-12-22": 6
+      "2026-12-22": 10
     }
   },
   {
@@ -33,17 +33,17 @@
     "url": "https://loc-hml.uspot.com.br/health",
     "icon": "https://icons.duckduckgo.com/ip3/loc-hml.uspot.com.br.ico",
     "slug": "localizacao-por-perto-e-encontros",
-    "status": "down",
+    "status": "up",
     "uptime": "99.84%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.99%",
+    "uptimeDay": "99.68%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.98%",
     "uptimeYear": "99.84%",
-    "time": 529,
-    "timeDay": 592,
-    "timeWeek": 613,
-    "timeMonth": 560,
-    "timeYear": 529,
+    "time": 528,
+    "timeDay": 535,
+    "timeWeek": 594,
+    "timeMonth": 556,
+    "timeYear": 528,
     "dailyMinutesDown": {
       "2026-10-24": 73,
       "2026-11-01": 10,
@@ -54,7 +54,7 @@
       "2026-11-15": 5,
       "2026-11-18": 5,
       "2026-11-24": 5,
-      "2026-12-22": 0
+      "2026-12-22": 5
     }
   },
   {
@@ -80,17 +80,17 @@
     "url": "https://hml.uspot.com.br",
     "icon": "https://icons.duckduckgo.com/ip3/hml.uspot.com.br.ico",
     "slug": "pagina-do-convite",
-    "status": "down",
-    "uptime": "99.94%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.99%",
-    "uptimeYear": "99.94%",
-    "time": 1279,
-    "timeDay": 753,
+    "status": "up",
+    "uptime": "99.93%",
+    "uptimeDay": "99.69%",
+    "uptimeWeek": "99.96%",
+    "uptimeMonth": "99.98%",
+    "uptimeYear": "99.93%",
+    "time": 1271,
+    "timeDay": 712,
     "timeWeek": 634,
-    "timeMonth": 704,
-    "timeYear": 1279,
+    "timeMonth": 702,
+    "timeYear": 1271,
     "dailyMinutesDown": {
       "2026-10-29": 5,
       "2026-11-01": 4,
@@ -101,7 +101,7 @@
       "2026-11-15": 5,
       "2026-11-18": 5,
       "2026-11-24": 4,
-      "2026-12-22": 0
+      "2026-12-22": 4
     }
   }
 ]
