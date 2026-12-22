@@ -1,7 +1,7 @@
 url: https://loc-hml.uspot.com.br/health
-status: up
-code: 200
-responseTime: 577
-lastUpdated: 2026-12-22T03:35:46.677Z
+status: down
+code: 502
+responseTime: 606
+lastUpdated: 2026-12-22T16:05:55.622Z
 startTime: 2026-10-24T12:54:17.621Z
 generator: Upptime <https://github.com/upptime/upptime>
